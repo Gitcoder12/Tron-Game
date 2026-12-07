@@ -1,5 +1,24 @@
 # Tron Game
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Play](#play) | Chapter |
+| 02 · [Rules](#rules) | Chapter |
+| 03 · [Stack](#stack) | Chapter |
+| 04 · [Author](#author) | Chapter |
+| 05 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 06 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 07 · [Confirmed findings](#confirmed-findings) | Section |
+| 08 · [Next actions](#next-actions) | Section |
+| 09 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 Two-player Tron light-cycle game in a single HTML file. No dependencies, no install.
 
 ## Play
@@ -60,8 +79,3 @@ This section supplements the maintainer-authored README above. The original text
 - Detecting a collision with a trail or boundary
 - Determining the last surviving player
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
